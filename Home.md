@@ -1,6 +1,6 @@
 Welcome to the Stitch wiki!
 
-#Stitch Proposal
+# Stitch Proposal
 
 + [MVP List] (mvp-list)
 + [Database Schema] (schema)
