@@ -2,4 +2,4 @@
 
 ## API Endpoints
 
-`**users**`
+### `users`
