@@ -1,3 +1,3 @@
 # Wireframes
 
-![Main Screen](C:\Users\Jeff\Desktop\Fullstack_wireframes\Main_Screen)
+![Main Screen](https://imgur.com/TF6wdYj)
