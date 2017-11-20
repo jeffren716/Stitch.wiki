@@ -11,7 +11,10 @@
    * Components:
       * `SessionButtonsContainer` + `SessionButtons`
          * State: `session`
-      * `SearchBar` + `SearchBarContainer`
+      * `SearchBarIndexContainer` + `SearchBarIndex`
+         * State: `channels`, `users`
+         * Components: 
+            * `SearchBarIndexItem`
 
 ## SideBar
    * `FollowIndexContainer` + `FollowIndex`
@@ -38,4 +41,5 @@
       * State: `channels[:id]`, `users[:id]`, `irc[:id]`
 ## Session
    * `SessionFormContainer` + `SessionForm`
-      * 
+      * Route: `/#/`
+      * State: `errors.login`
