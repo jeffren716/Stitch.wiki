@@ -2,3 +2,4 @@
 
 ## Functional component hierarchy
    * `Root`
+      * `App`
