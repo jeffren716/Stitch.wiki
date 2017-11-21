@@ -1,13 +1,13 @@
 # Wireframes
 
 ## Main Screen
-![Main Screen](https://imgur.com/2TryXuf.png)
+![Main Screen](https://imgur.com/qDlI3qU.png)
 
 ## Directory
-![Directory](https://imgur.com/JmmfIni.png)
+![Directory](https://imgur.com/xuIXoai.png)
 
 ## Channel
-![Channel](https://imgur.com/TF6wdYj.png)
+![Channel](https://imgur.com/2NkBZF8.png)
 
 ## User
-![User](https://imgur.com/XJn8PQq.png)
+![User](https://imgur.com/0Oe2Biq.png)
