@@ -4,9 +4,8 @@
 |Column Name      |Data Type     |Details                    |
 |-----------------|--------------|---------------------------|
 |`id`             |integer       |not null, primary key      |
-|`irc_id`         |integer       |not null                   |
 |`username`       |string        |not null, indexed, unique  |
-|`profile_picture`|string        |not null
+|`profile_picture`|string        |not null                   |
 |`password_digest`|string        |not null                   |
 |`session-token`  |string        |not null, indexed, unique  |
 |`stream_title`   |string        |                           |
