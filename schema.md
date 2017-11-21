@@ -5,7 +5,6 @@
 |-----------------|--------------|---------------------------|
 |`id`             |integer       |not null, primary key      |
 |`irc_id`         |integer       |not null                   |
-|`follows_id`     |integer       |foreign key, points to follower_id  |
 |`username`       |string        |not null, indexed, unique  |
 |`profile_picture`|string        |not null
 |`password_digest`|string        |not null                   |
