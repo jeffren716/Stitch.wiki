@@ -11,10 +11,9 @@
    * Components:
       * `SessionButtonsContainer` + `SessionButtons`
          * State: `session`
-      * `SearchBarIndexContainer` + `SearchBarIndex`
-         * State: `channels`, `users`
+      * `SearchBarPresentation`
          * Components: 
-            * `SearchBarIndexItem`
+            * `SearchBarIndex` + `SearchBarItem`
 
 ## SideBar
    * `FollowIndexContainer` + `FollowIndex`
