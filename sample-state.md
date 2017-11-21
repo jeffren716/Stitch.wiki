@@ -13,13 +13,13 @@
               profile_picture: "picture_url"
            },
            5: { 
-              id: 1,
+              id: 5,
               username: "red_cardinal",
               stream_title: "exciting title",
               profile_picture: "picture_url"
            },
            6: { 
-              id: 1,
+              id: 6,
               username: "yellow_canary",
               stream_title: "exciting title",
               profile_picture: "picture_url"
