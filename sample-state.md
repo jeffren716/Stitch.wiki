@@ -21,7 +21,7 @@
     users: {
       11: {
         id: 11,
-        irc_id: {...},
+        irc: {...},
         stream_url: "https://examplestreamforwindows.com",
         stream_title: "exciting title",
         username: "windows",
@@ -29,7 +29,7 @@
       }
       12: {
         id: 12,
-        irc_id: {...},
+        irc: {...},
         stream_url: "https://examplestreamformacintosh.com",
         stream_title: "exciting title",
         username: "macintosh",
@@ -37,7 +37,7 @@
       },
       13: {
         id: 13,
-        irc_id: {...},
+        irc: {...},
         stream_url: "https://examplestreamforlinux.com",
         stream_title: "exciting title",
         username: "linux",
