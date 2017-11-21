@@ -28,3 +28,11 @@
 |`follower_id`    |integer       |not null, foreign key, point to a user      |
 |`created_at`     |datetime      |not null                   |
 |`updated_at`     |datetime      |not null                   |
+
+### `irc`
+|Column Name      |Data Type     |Details                    |
+|-----------------|--------------|---------------------------|
+|`id`             |integer       |not null, primary key      |
+|`user_id`        |integer       |not null, foreign key pointing to user     |
+|`created_at`     |datetime      |not null                   |
+|`updated_at`     |datetime      |not null                   |
