@@ -19,16 +19,19 @@
       11: {
         id: 11,
         irc_id: 11,
+        stream_url: "https://examplestreamforwindows.com",
         username: "windows"
       }
       12: {
         id: 12,
         irc_id: 12,
+        stream_url: "https://examplestreamformacintosh.com",
         username: "macintosh"
       },
       13: {
         id: 13,
         irc_id: 13,
+        stream_url: "https://examplestreamforlinux.com",
         username: "linux"
       }
     }
@@ -43,6 +46,7 @@
     currentUser: {
       id: 57,
       irc_id: 57,
+      stream_url: "https://examplestream.com",
       username: "blue_hawk",
       followed_users: [5, 6, 7]
     }
