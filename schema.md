@@ -5,7 +5,7 @@
 |-----------------|--------------|---------------------------|
 |`id`             |integer       |not null, primary key      |
 |`irc_id`         |integer       |not null                   |
-|`follows_id`     |integer       |foreign key                |
+|`follows_id`     |integer       |foreign key, points to follower_id  |
 |`username`       |string        |not null, indexed, unique  |
 |`profile_picture`|string        |not null
 |`password_digest`|string        |not null                   |
@@ -26,7 +26,7 @@
 |Column Name      |Data Type     |Details                    |
 |-----------------|--------------|---------------------------|
 |`id`             |integer       |not null, primary key      |
-|`user_id`        |integer       |not null, foreign key      |
-|`follower_id`    |integer       |not null, foreign key      |
+|`user_id`        |integer       |not null, foreign key, point to a user      |
+|`follower_id`    |integer       |not null, foreign key, point to a user      |
 |`created_at`     |datetime      |not null                   |
 |`updated_at`     |datetime      |not null                   |
