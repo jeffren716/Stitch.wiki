@@ -21,7 +21,6 @@
     users: {
       11: {
         id: 11,
-        irc: {...},
         stream_url: "https://examplestreamforwindows.com",
         stream_title: "exciting title",
         username: "windows",
@@ -29,7 +28,6 @@
       }
       12: {
         id: 12,
-        irc: {...},
         stream_url: "https://examplestreamformacintosh.com",
         stream_title: "exciting title",
         username: "macintosh",
@@ -37,7 +35,6 @@
       },
       13: {
         id: 13,
-        irc: {...},
         stream_url: "https://examplestreamforlinux.com",
         stream_title: "exciting title",
         username: "linux",
@@ -45,6 +42,20 @@
       }
     }
   },
+  irc: {
+     1: {
+       id: 1,
+       user_id: 1,
+     },
+     2: {
+       id: 2,
+       user_id: 5,
+     },
+     3: {
+       id: 3,
+       user_id: 6
+     }
+  }
   ui: {
     loading: true/false
   },
@@ -54,7 +65,6 @@
   session: {
     currentUser: {
       id: 57,
-      irc_id: {...},
       stream_url: "https://examplestream.com",
       stream_title: "",
       username: "blue_hawk",
