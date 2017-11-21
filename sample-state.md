@@ -5,36 +5,17 @@
       1: {
         id: 1,
         name: "music",
-        users: {
-           1: { 
-              id: 1,
-              username: "black_crow",
-              stream_title: "exciting title",
-              profile_picture: "picture_url"
-           },
-           5: { 
-              id: 5,
-              username: "red_cardinal",
-              stream_title: "exciting title",
-              profile_picture: "picture_url"
-           },
-           6: { 
-              id: 6,
-              username: "yellow_canary",
-              stream_title: "exciting title",
-              profile_picture: "picture_url"
-           }
-        }
+        users: [1, 5, 6]
       },
       2: {
         id: 2,
         name: "art",
-        users: {...}
+        users: [2, 7, 10]
       },
       3: {
         id: 3,
         name: "gaming",
-        users: {...}
+        users: [3, 4, 8, 9]
       }
     },
     users: {
