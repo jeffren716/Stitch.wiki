@@ -9,7 +9,7 @@
 |`username`       |string        |not null, indexed, unique  |
 |`password_digest`|string        |not null                   |
 |`session-token`  |string        |not null, indexed, unique  |
-|`title`          |string        |                           |
+|`stream_title`   |string        |                           |
 |`created_at`     |datetime      |not null                   |
 |`updated_at`     |datetime      |not null                   |
 
