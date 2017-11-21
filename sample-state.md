@@ -20,19 +20,22 @@
         id: 11,
         irc_id: 11,
         stream_url: "https://examplestreamforwindows.com",
-        username: "windows"
+        username: "windows",
+        profile_picture: "exampleurl"
       }
       12: {
         id: 12,
         irc_id: 12,
         stream_url: "https://examplestreamformacintosh.com",
-        username: "macintosh"
+        username: "macintosh",
+        profile_picture: "exampleurl"
       },
       13: {
         id: 13,
         irc_id: 13,
         stream_url: "https://examplestreamforlinux.com",
-        username: "linux"
+        username: "linux",
+        profile_picture: "exampleurl"
       }
     }
   },
@@ -48,6 +51,7 @@
       irc_id: 57,
       stream_url: "https://examplestream.com",
       username: "blue_hawk",
+      profile_picture: "exampleurl",
       followed_users: [5, 6, 7]
     }
   }
