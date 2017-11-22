@@ -7,7 +7,7 @@
 |`username`       |string        |not null, indexed, unique  |
 |`profile_picture`|string        |not null                   |
 |`password_digest`|string        |not null                   |
-|`session-token`  |string        |not null, indexed, unique  |
+|`session_token`  |string        |not null, indexed, unique  |
 |`stream_title`   |string        |                           |
 |`created_at`     |datetime      |not null                   |
 |`updated_at`     |datetime      |not null                   |
