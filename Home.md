@@ -1,6 +1,6 @@
 Welcome to the Stitch wiki!
 
-# [stitch-tv](https://stitch-tv.herokuapp.com)
+### [stitch-tv](https://stitch-tv.herokuapp.com)
 
 # Stitch Proposal
 
